@@ -1,0 +1,1 @@
+<?php $id=(int)($_GET['id']??0);if($id)(new Database())->execute('DELETE FROM artikel WHERE id=?','i',[$id]);header('Location: '.BASE_URL.'/artikel');exit;

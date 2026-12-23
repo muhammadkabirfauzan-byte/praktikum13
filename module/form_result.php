@@ -1,0 +1,1 @@
+<h2>Hasil Form</h2><?php if($_SERVER['REQUEST_METHOD']!=='POST'){echo '<p>Silakan kirim form terlebih dahulu.</p>';}else{foreach($_POST as $k=>$v){echo '<p><b>'.htmlspecialchars($k).':</b> '.htmlspecialchars(is_array($v)?implode(', ',$v):(string)$v).'</p>';}}?><a href="<?= BASE_URL ?>/form-demo">Kembali ke form</a>
